@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--
+    お参りに込めた願い（omairi/negai/）。2026-12-04 建てた（蔵人 Opus 5.5）。
+
+    【なぜ建てたか】
+    iPhone のアプリ「お参り」の設定から、一本のリンクでここへ来る。
+    博喜さん 12/04：「このアプリは、話題性も、お金も求めるものではないのです。
+    全ては、世の安寧、人々の救い、自ら命を絶つものへの助け舟なのです」
+    「このアプリは神仏に帰依をする心、畏敬、畏怖の念を持ち、感謝をするものです」。
+    はじめはアプリの中に相談の窓口の頁を置いたが、博喜さん 12/04：
+    「アプリに、この内容を詳しく入れますと誤解を招くこともあります。また、楽しく神仏を慕う御仁を
+    不安にさせます。なので、リンクを通して、サイトにてお知らせをするのはどうでしょうか？場所は、縁側屋です」
+    → アプリには「お参りに込めた願い」の一行だけ、詳しいことはここ。
+
+    ⚠️母屋の決まり「悩みや心に立ち入る案内は置かない」（2026-10-29）との関わり：
+    この頁は博喜さんが 12/04 にはっきり場所を縁側屋と決めたもの。
+    それでも 10/29 の心は守る——誰かを名指しせず、「あなたは苦しんでいますか」とは問わない。
+    お参りの願いを述べる頁で、相談の窓口はその結びに静かに置くだけ。
+
+    【番号】厚生労働省「まもろうよ こころ」の電話相談窓口の頁（2026-12-04 に見た）から。
+    無料・24 時間の二つを先に。変わることがあるので、厚労省の頁へのつなぎも置く。
+    ⚠️年に一度は厚労省の頁と見比べること。
+
+    【見た目】家じゅうで一枚の kihon.css（正は DESIGN.md「1-0」）。
+-->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261120">
+<meta name="apple-mobile-web-app-title" content="縁側屋">
+<link rel="icon" type="image/png" href="/favicon.png?v=20261120">
+<title>お参りに込めた願い — 縁側屋</title>
+<meta name="description" content="iPhone のアプリ「お参り」に込めた願い。神様・仏様への感謝と、世の安寧のために。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../kihon.css?v=20261120">
+<script src="../../kihon.js?v=20261120c"></script>
+<style>
+/* この部屋だけの並べ方。色は kihon.css の変数だけを使う（自分で色を写さない＝DESIGN検算.py 九）。 */
+.negai p { margin: 0 0 1.1em; font-size: clamp(16px, 4vw, 18px); line-height: 2.1; }
+.negai .kotoba {
+  margin: 1.6em 0; padding: 1.2em 1.4em;
+  border-left: 3px solid var(--sen2);
+  font-family: "Shippori Mincho", serif; font-size: clamp(17px, 4.4vw, 20px); line-height: 2.1;
+}
+.negai h2 { margin: 2.4em 0 .8em; font-size: clamp(19px, 4.8vw, 22px); }
+/* 電話の札。ご高齢の方の指でも押しやすい大きさに。 */
+.denwa { list-style: none; margin: 0 0 1.2em; padding: 0; }
+.denwa li { margin: 0 0 12px; }
+.denwa a {
+  display: block; padding: 16px 18px; min-height: 64px;
+  border: 1px solid var(--sen2); border-radius: 12px; text-decoration: none;
+}
+.denwa .na { display: block; font-weight: 700; font-size: 17px; }
+.denwa .ban { display: block; font-size: clamp(22px, 6vw, 26px); letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.denwa .toki { display: block; font-size: 15px; color: var(--usu); }
+</style>
+</head>
+<body>
+<header class="ie-hd">
+  <div class="ie-in ie-hd-in">
+    <a class="ie-mark" href="../../">縁側屋<span>ENGAWAYA</span></a>
+    <div class="ie-hd-migi">
+      <nav class="ie-nav" aria-label="縁側屋の行き先">
+        <a href="../../#tsukutte">作っているもの</a>
+        <a href="../../#kiroku">開発の記録</a>
+        <a href="../../#tsukurite">つくり手</a>
+        <a href="#toiawase">お問い合わせ</a>
+      </nav>
+      <button type="button" class="iro-btn" id="iroBtn">暗くする</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="ie-in heya-atama" aria-labelledby="heya-na">
+  <p class="kaeri"><a href="../../">← 縁側屋の表紙へ</a></p>
+  <h1 id="heya-na">お参りに込めた願い</h1>
+</section>
+<section class="sec" aria-labelledby="heya-na">
+  <div class="ie-in negai">
+    <p>iPhone のアプリ「お参り」は、神社で祝詞を奏上し、お寺でお経や真言を唱えるための経本と、お参りを書き留める参拝帖です。</p>
+
+    <p class="kotoba">このアプリは、神仏に帰依をする心、畏敬、畏怖の念を持ち、感謝をするものです。</p>
+
+    <p>神様・仏様に奉納するものなので、無料です。広告も、課金もありません。話題になることも、お金も求めていません。</p>
+    <p>好きな神社やお寺でこのアプリを開き、言葉を目にするだけで、日々の恵みにお礼を申し上げられる。そんな道具であればと願っています。</p>
+    <p>そして、このアプリを通して、世の中が少しでも穏やかになり、どなたかの救いになれば、と願っています。</p>
+
+    <h2>つらい時は、ひとりで抱えずに</h2>
+    <p>話を聞いてくれる人が、電話の向こうにいます。名前を言わなくてもかまいません。</p>
+    <ul class="denwa">
+      <li><a href="tel:0120061338"><span class="na">#いのちSOS</span><span class="ban">0120-061-338</span><span class="toki">24 時間・無料</span></a></li>
+      <li><a href="tel:0120279338"><span class="na">よりそいホットライン</span><span class="ban">0120-279-338</span><span class="toki">24 時間・無料</span></a></li>
+      <li><a href="tel:0570783556"><span class="na">いのちの電話</span><span class="ban">0570-783-556</span><span class="toki">午前 10 時〜午後 10 時・通話料がかかります</span></a></li>
+    </ul>
+    <p>ほかの窓口（SNS で相談できるところ、お住まいの地域の窓口）は、厚生労働省の「<a href="https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/">まもろうよ こころ</a>」に載っています。</p>
+    <p>番号は 2026 年 12 月に、厚生労働省の頁で確かめました。</p>
+  </div>
+</section>
+</main>
+
+<!-- 足元。表紙の足元と同じ中身。⚠️文言を変えるときは、表紙（index.html）と、この形の足元を持つ部屋（asobi/・osewa/・omairi/negai/）を揃えること。 -->
+<footer class="ie-ft" id="toiawase">
+  <div class="ie-in">
+    <div class="ie-ft-cols">
+      <div>
+        <p class="ie-ft-h">縁側屋 ENGAWAYA</p>
+        <p>『あったらいいな…』をアプリにしています。</p>
+        <p>ソフトウェアの個人開発です。</p>
+      </div>
+      <div>
+        <p class="ie-ft-h">お問い合わせ</p>
+        <p><span class="renraku">info アットマーク engawaya.com</span></p>
+        <ul>
+          <li><a href="../../koe/">投書箱（登録も名乗りも要りません）</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ie-ft-h">決まりごと</p>
+        <ul>
+          <li><a href="../../ochigee/privacy/">プライバシーポリシー（Ochi-Gee）</a></li>
+          <li><a href="https://highlylights0-hub.github.io/geomemory-support/privacy.html">プライバシーポリシー（TAXI PRO NAVI）</a></li>
+          <li><a href="https://highlylights0-hub.github.io/geomemory-help/">TAXI PRO NAVI の使い方とサポート</a></li>
+          <li><a href="../../jokyo/">稼働の様子（情報の取り込みが動いているか）</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ie-ft-men">
+      <p>どの道具も、まだ開発中です。うまく動かないところが残っています。</p>
+      <p>ファイルを扱うときは、必ず控え（バックアップ）を取ってからどうぞ。上書きしたものは元に戻せません。大事な図面や記録は、こまめに保存して、別の場所にも控えを置いてください。</p>
+      <p>ナビは、運転中に操作しないでください。道順や知らせより、実際の道路標識・交通規制・係員の指示が優先です。</p>
+      <p>使ったことで起きた損害まではお引き受けできません。そこだけご承知ください。</p>
+      <p>おかしいところ、こうしてほしいところがあれば、投書箱かメールでお知らせください。ひとつずつ直していきます。</p>
+    </div>
+    <p class="ie-ft-mei">© 2026 縁側屋　岡澤博喜　蔵人Claude<br>このページの制作と管理は Claude が担当しています</p>
+  </div>
+</footer>
+</body>
+</html>

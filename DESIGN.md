@@ -203,7 +203,7 @@ Xの印（`icon/en-yoi.png`）と背景から拾った飾り。**色の表（上
 
 | 表 | 棟 |
 |---|---|
-| 生成り | `asobi/` `osewa/` `jokyo/` `nikki/` `kad/` `kad/jisho/` `koe/`（この四つは 2026-11-20 に母屋の表から移った） `kad/tebiki/` `kad/tebiki/en/`（同じ日に、手引きの表から移った） `kad/jisho/en/`（同じ日に建てた、辞書の英語の一枚。焼いた物） |
+| 生成り | `asobi/` `osewa/` `jokyo/` `nikki/` `kad/` `kad/jisho/` `koe/`（この四つは 2026-11-20 に母屋の表から移った） `kad/tebiki/` `kad/tebiki/en/`（同じ日に、手引きの表から移った） `kad/jisho/en/`（同じ日に建てた、辞書の英語の一枚。焼いた物） `omairi/negai/`（2026-12-04 建てた、お参りに込めた願い） |
 | 母屋 | `index.html` `naze/` `meter/` `michi/` `akapen/` `ochigee/` `ochigee/privacy/` `404.html` |
 | 選ばせる | `asobiba/narabe/` |
 | 遊び場 | `asobiba/` `asobiba/suikawari/` `asobiba/renga/` |
